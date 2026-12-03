@@ -70,7 +70,7 @@ These are the files of the `checkpoint.zip` linked from the
 
 ## Pipeline template
 
-`meshroom/sdmUniPs.mgt` (*File > New Pipeline > Sdm Uni Ps*) runs the structure-from-motion of AliceVision, segments the
+`meshroom/universalPhotometricStereoSdmunips.mgt` (*File > New Pipeline > Universal Photometric Stereo Sdmunips*) runs the structure-from-motion of AliceVision, segments the
 object with SAM 3, exports the undistorted images and estimates the normals and the BRDF maps with `SDMUniPS`.
 
 It needs [mrSegmentation](https://github.com/meshroomHub/mrSegmentation) (node `ImageSegmentationSam3`), not in the plugin
@@ -204,7 +204,7 @@ when SDM-UniPS is not installed in the venv. Checkpoints elsewhere: `modelPath` 
 ```
 mrSDMUniPS/
 ├── meshroom/
-│   ├── sdmUniPs.mgt               # Pipeline template
+│   ├── universalPhotometricStereoSdmunips.mgt               # Pipeline template
 │   └── SDM-UniPS/
 │       ├── __init__.py
 │       ├── SDM-UniPS.py           # Meshroom node definition
